@@ -8,6 +8,10 @@ import requests
 from dotenv import load_dotenv
 
 
+# =========================================================
+# 1. PROJECT CONFIGURATION
+# =========================================================
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 INPUT_REPORT = (
@@ -24,40 +28,87 @@ OUTPUT_REPORT = (
     / "proofpath_ai_intelligence_report.json"
 )
 
+# Load local environment variables.
+# This continues to support your local .env file.
 load_dotenv(PROJECT_ROOT / ".env")
 
-API_KEY = os.getenv("GEMINI_API_KEY")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+
+# =========================================================
+# 2. CONFIGURATION READER
+# =========================================================
+
+def get_config_value(key, default=None):
+    """
+    Read configuration from environment variables first,
+    then from Streamlit Cloud Secrets.
+
+    Local development:
+        Reads values from .env.
+
+    Streamlit Cloud:
+        Reads values from st.secrets.
+    """
+
+    value = os.getenv(key)
+
+    if value:
+        return value
+
+    try:
+        import streamlit as st
+
+        return st.secrets.get(key, default)
+
+    except Exception:
+        return default
 
 
-# ---------------------------------------------------------
-# 1. LOAD EXISTING ASSESSMENT
-# ---------------------------------------------------------
+API_KEY = get_config_value("GEMINI_API_KEY")
+
+MODEL = get_config_value(
+    "GEMINI_MODEL",
+    "gemini-3.5-flash-lite"
+)
+
+
+# =========================================================
+# 3. LOAD EXISTING ASSESSMENT
+# =========================================================
 
 def load_assessment():
 
     if not INPUT_REPORT.exists():
+
         raise FileNotFoundError(
             f"Assessment report not found: {INPUT_REPORT}"
         )
 
-    with open(INPUT_REPORT, "r", encoding="utf-8") as file:
+    with open(
+        INPUT_REPORT,
+        "r",
+        encoding="utf-8"
+    ) as file:
+
         return json.load(file)
 
 
-# ---------------------------------------------------------
-# 2. PREPARE EVIDENCE CONTEXT
-# ---------------------------------------------------------
+# =========================================================
+# 4. PREPARE EVIDENCE CONTEXT
+# =========================================================
 
 def prepare_evidence_context(report):
 
     repository = report.get("repository", {})
 
     assessment_data = report.get(
-        "capability_assessment", {}
+        "capability_assessment",
+        {}
     )
 
-    explanations = report.get("explanations", {})
+    explanations = report.get(
+        "explanations",
+        {}
+    )
 
     # Correct structure: assessments, not capabilities.
     capabilities = assessment_data.get(
@@ -66,7 +117,8 @@ def prepare_evidence_context(report):
     )
 
     explanation_capabilities = explanations.get(
-        "capabilities", []
+        "capabilities",
+        []
     )
 
     explanation_lookup = {}
@@ -90,7 +142,8 @@ def prepare_evidence_context(report):
         )
 
         explanation = explanation_lookup.get(
-            capability_name, {}
+            capability_name,
+            {}
         )
 
         signals = item.get("detected_signals", [])
@@ -103,11 +156,16 @@ def prepare_evidence_context(report):
             if isinstance(signal, dict):
 
                 prepared_signals.append({
+
                     "name": signal.get("name"),
+
                     "signal_id": signal.get("signal_id"),
+
                     "matched_terms": signal.get(
-                        "matched_terms", []
+                        "matched_terms",
+                        []
                     )
+
                 })
 
         prepared_evidence = []
@@ -117,21 +175,28 @@ def prepare_evidence_context(report):
             if isinstance(evidence_item, dict):
 
                 prepared_evidence.append({
+
                     "source_file": evidence_item.get(
                         "source_file"
                     ),
+
                     "source_url": evidence_item.get(
                         "source_url"
                     ),
+
                     "evidence_type": evidence_item.get(
                         "evidence_type"
                     ),
+
                     "text": str(
                         evidence_item.get("text", "")
                     )[:1800],
+
                     "matched_signals": evidence_item.get(
-                        "matched_signals", []
+                        "matched_signals",
+                        []
                     )
+
                 })
 
         prepared_capabilities.append({
@@ -141,11 +206,13 @@ def prepare_evidence_context(report):
             "status": item.get("status"),
 
             "total_signals_found": item.get(
-                "total_signals_found", 0
+                "total_signals_found",
+                0
             ),
 
             "stronger_signals_found": item.get(
-                "stronger_signals_found", 0
+                "stronger_signals_found",
+                0
             ),
 
             "detected_signals": prepared_signals,
@@ -157,12 +224,15 @@ def prepare_evidence_context(report):
             ),
 
             "existing_recommendations": explanation.get(
-                "learning_recommendations", []
+                "learning_recommendations",
+                []
             ),
 
             "technical_observations": explanation.get(
-                "technical_observations", []
+                "technical_observations",
+                []
             )
+
         })
 
     return {
@@ -170,19 +240,25 @@ def prepare_evidence_context(report):
         "product": "ProofPath AI",
 
         "repository": {
+
             "name": repository.get("name"),
+
             "url": repository.get("url"),
+
             "description": repository.get("description"),
+
             "primary_language": repository.get("language")
+
         },
 
         "capabilities": prepared_capabilities
+
     }
 
 
-# ---------------------------------------------------------
-# 3. BUILD GROUNDED AI PROMPT
-# ---------------------------------------------------------
+# =========================================================
+# 5. BUILD GROUNDED AI PROMPT
+# =========================================================
 
 def build_prompt(context):
 
@@ -246,16 +322,17 @@ REPOSITORY EVIDENCE:
 """
 
 
-# ---------------------------------------------------------
-# 4. CALL GEMINI API
-# ---------------------------------------------------------
-
+# =========================================================
+# 6. CALL GEMINI API
+# =========================================================
 
 def call_gemini(prompt):
 
     if not API_KEY:
+
         raise RuntimeError(
-            "GEMINI_API_KEY is missing from .env"
+            "GEMINI_API_KEY is missing from .env "
+            "or Streamlit Cloud Secrets."
         )
 
     model_name = MODEL.removeprefix("models/")
@@ -267,33 +344,63 @@ def call_gemini(prompt):
     )
 
     max_attempts = 4
-    retryable_statuses = {429, 500, 502, 503, 504}
+
+    retryable_statuses = {
+        429,
+        500,
+        502,
+        503,
+        504
+    }
 
     for attempt in range(1, max_attempts + 1):
 
         try:
+
             response = requests.post(
+
                 url,
-                params={"key": API_KEY},
-                json={
-                    "contents": [
-                        {
-                            "parts": [
-                                {"text": prompt}
-                            ]
-                        }
-                    ],
-                    "generationConfig": {
-                        "temperature": 0.2,
-                        "responseMimeType": "application/json"
-                    }
+
+                params={
+                    "key": API_KEY
                 },
+
+                json={
+
+                    "contents": [
+
+                        {
+
+                            "parts": [
+
+                                {
+                                    "text": prompt
+                                }
+
+                            ]
+
+                        }
+
+                    ],
+
+                    "generationConfig": {
+
+                        "temperature": 0.2,
+
+                        "responseMimeType": "application/json"
+
+                    }
+
+                },
+
                 timeout=120
+
             )
 
         except requests.exceptions.RequestException as error:
 
             if attempt == max_attempts:
+
                 raise RuntimeError(
                     f"Gemini connection failed after "
                     f"{max_attempts} attempts: {error}"
@@ -307,25 +414,32 @@ def call_gemini(prompt):
             )
 
             time.sleep(wait_time)
+
             continue
 
         if response.status_code in retryable_statuses:
 
             if attempt == max_attempts:
+
                 raise RuntimeError(
                     f"Gemini API error {response.status_code}: "
                     f"{response.text[:1500]}"
                 )
 
-            retry_after = response.headers.get("Retry-After")
+            retry_after = response.headers.get(
+                "Retry-After"
+            )
 
             try:
+
                 wait_time = (
                     max(1, int(retry_after))
                     if retry_after
                     else 2 ** attempt
                 )
+
             except ValueError:
+
                 wait_time = 2 ** attempt
 
             print(
@@ -336,15 +450,18 @@ def call_gemini(prompt):
             )
 
             time.sleep(wait_time)
+
             continue
 
         if response.status_code != 200:
+
             raise RuntimeError(
                 f"Gemini API error {response.status_code}: "
                 f"{response.text[:1500]}"
             )
 
         try:
+
             result = response.json()
 
             generated_text = (
@@ -354,7 +471,13 @@ def call_gemini(prompt):
 
             return json.loads(generated_text)
 
-        except (KeyError, IndexError, TypeError, ValueError) as error:
+        except (
+            KeyError,
+            IndexError,
+            TypeError,
+            ValueError
+        ) as error:
+
             raise RuntimeError(
                 f"Could not parse Gemini response: {error}"
             )
@@ -363,9 +486,10 @@ def call_gemini(prompt):
         "Gemini request failed after all retry attempts."
     )
 
-# ---------------------------------------------------------
-# 5. RULE-BASED FALLBACK
-# ---------------------------------------------------------
+
+# =========================================================
+# 7. RULE-BASED FALLBACK
+# =========================================================
 
 def build_fallback_report(report, error):
 
@@ -384,19 +508,23 @@ def build_fallback_report(report, error):
         ),
 
         "existing_explanations": report.get(
-            "explanations", {}
+            "explanations",
+            {}
         )
+
     }
 
 
-# ---------------------------------------------------------
-# 6. GENERATE INTELLIGENCE REPORT
-# ---------------------------------------------------------
+# =========================================================
+# 8. GENERATE INTELLIGENCE REPORT
+# =========================================================
 
 def generate_intelligence_report():
 
     print("\n" + "=" * 65)
+
     print("PROOFPATH AI - LLM INTELLIGENCE ENGINE")
+
     print("=" * 65)
 
     report = load_assessment()
@@ -427,30 +555,39 @@ def generate_intelligence_report():
         if not API_KEY:
 
             raise RuntimeError(
-                "GEMINI_API_KEY is missing from .env"
+                "GEMINI_API_KEY is missing from "
+                ".env or Streamlit Cloud Secrets."
             )
 
-        print(f"\nConnecting to Gemini model: {MODEL}")
+        print(
+            f"\nConnecting to Gemini model: {MODEL}"
+        )
 
         prompt = build_prompt(context)
 
         intelligence = call_gemini(prompt)
 
         intelligence["provider"] = "Google Gemini"
+
         intelligence["model"] = MODEL
+
         intelligence["status"] = "Success"
 
-        print("\nGemini analysis completed successfully.")
+        print(
+            "\nGemini analysis completed successfully."
+        )
 
     except Exception as error:
 
         print("\nLLM generation unavailable.")
+
         print("Reason:", error)
 
         print("\nUsing rule-based fallback.")
 
         intelligence = build_fallback_report(
-            report, error
+            report,
+            error
         )
 
     final_output = {
@@ -462,6 +599,7 @@ def generate_intelligence_report():
         "repository": context["repository"],
 
         "intelligence": intelligence
+
     }
 
     OUTPUT_REPORT.parent.mkdir(
@@ -483,10 +621,13 @@ def generate_intelligence_report():
         )
 
     print("\n" + "=" * 65)
+
     print("INTELLIGENCE REPORT GENERATED")
+
     print("=" * 65)
 
     print("\nSaved at:")
+
     print(OUTPUT_REPORT)
 
     print(
@@ -510,5 +651,10 @@ def generate_intelligence_report():
     return final_output
 
 
+# =========================================================
+# 9. MAIN ENTRY POINT
+# =========================================================
+
 if __name__ == "__main__":
+
     generate_intelligence_report()
