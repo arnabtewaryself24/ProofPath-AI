@@ -1,0 +1,49 @@
+
+# Secrets
+.env
+.env.*
+
+# Python environment and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.log
+*.bak
+*backup*
+*_pre_unified_panel.py
+
+# Raw and unrelated datasets
+data/raw/
+data/processed/*
+
+# Keep ProofPath AI demonstration reports
+!data/processed/proofpath_ai_intelligence_report.json
+!data/processed/proofpath_assessment_report.json
+!data/processed/proofpath_consistency_report.json
+!data/processed/proofpath_evaluation_report.json
+!data/processed/proofpath_grounding_report.json
+!data/processed/proofpath_integrated_evaluation_report.json
+!data/processed/proofpath_master_evaluation_report.json
+
+# Model training artefacts
+models/
+
+# Generated ML reports and unrelated reports
+reports/ml/
+reports/*torvalds*
+
+# Keep the final ProofPath AI PDF
+!reports/ProofPath_AI_Assessment_Report.pdf

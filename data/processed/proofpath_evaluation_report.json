@@ -1,0 +1,304 @@
+{
+    "validator": "ProofPath Evidence Validator",
+    "validator_version": "1.0",
+    "validation_scope": "Evidence availability and source traceability. Individual AI claims are not semantically verified.",
+    "summary": {
+        "total_ai_capability_insights": 5,
+        "capabilities_with_evidence": 3,
+        "capabilities_without_evidence": 2,
+        "unknown_capabilities": 0,
+        "total_evidence_items": 16,
+        "traceable_evidence_items": 16,
+        "evidence_coverage_rate": 60.0,
+        "source_traceability_rate": 100.0
+    },
+    "capability_results": [
+        {
+            "capability": "Python Programming",
+            "validation_status": "evidence_available",
+            "deterministic_status": "Partial evidence",
+            "detected_signal_count": 1,
+            "evidence_item_count": 5,
+            "traceable_evidence_count": 5,
+            "untraceable_evidence_count": 0,
+            "ai_claim_count": 2,
+            "claim_review_status": "manual_semantic_review_required",
+            "message": "Deterministic evidence exists and at least one evidence item has a traceable source location.",
+            "ai_claims_for_review": [
+                "Importing common libraries such as numpy, pandas, matplotlib, seaborn, and scikit-learn modules",
+                "Executing basic mathematical operations and library function calls inside a Jupyter Notebook"
+            ],
+            "evidence": [
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 9,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                    "signal_id": "python_imports",
+                    "signal_name": "Python library imports",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 10,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                    "signal_id": "python_imports",
+                    "signal_name": "Python library imports",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 7,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                    "signal_id": "python_imports",
+                    "signal_name": "Python library imports",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 0,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                    "signal_id": "python_imports",
+                    "signal_name": "Python library imports",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 6,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                    "signal_id": "python_imports",
+                    "signal_name": "Python library imports",
+                    "location_status": "traceable_to_notebook_cell"
+                }
+            ]
+        },
+        {
+            "capability": "Data Analysis",
+            "validation_status": "evidence_available",
+            "deterministic_status": "Evidence found",
+            "detected_signal_count": 3,
+            "evidence_item_count": 3,
+            "traceable_evidence_count": 3,
+            "untraceable_evidence_count": 0,
+            "ai_claim_count": 3,
+            "claim_review_status": "manual_semantic_review_required",
+            "message": "Deterministic evidence exists and at least one evidence item has a traceable source location.",
+            "ai_claims_for_review": [
+                "Creation of Pandas DataFrames from raw data arrays",
+                "Checking for null values using DataFrame methods",
+                "Using Seaborn to generate pairplots grouped by target classes"
+            ],
+            "evidence": [
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 2,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])",
+                    "signal_id": "pandas",
+                    "signal_name": "Pandas data manipulation",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 5,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "df.isnull().sum()",
+                    "signal_id": "data_cleaning",
+                    "signal_name": "Data cleaning",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 4,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "sns.pairplot(data = df, hue = 'wine class', palette ='Set2')",
+                    "signal_id": "visualization",
+                    "signal_name": "Data visualisation",
+                    "location_status": "traceable_to_notebook_cell"
+                }
+            ]
+        },
+        {
+            "capability": "Machine Learning",
+            "validation_status": "evidence_available",
+            "deterministic_status": "Evidence found",
+            "detected_signal_count": 7,
+            "evidence_item_count": 8,
+            "traceable_evidence_count": 8,
+            "untraceable_evidence_count": 0,
+            "ai_claim_count": 3,
+            "claim_review_status": "manual_semantic_review_required",
+            "message": "Deterministic evidence exists and at least one evidence item has a traceable source location.",
+            "ai_claims_for_review": [
+                "Instantiating and fitting a KNeighborsClassifier model",
+                "Splitting data using train_test_split and evaluating performance with accuracy_score",
+                "Applying StandardScaler for feature normalization"
+            ],
+            "evidence": [
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 11,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)",
+                    "signal_id": "knn",
+                    "signal_name": "K-Nearest Neighbours implementation",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 8,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)",
+                    "signal_id": "knn",
+                    "signal_name": "K-Nearest Neighbours implementation",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 7,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                    "signal_id": "knn",
+                    "signal_name": "K-Nearest Neighbours implementation",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 6,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                    "signal_id": "ml_imports",
+                    "signal_name": "Machine learning library usage",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 9,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                    "signal_id": "ml_imports",
+                    "signal_name": "Machine learning library usage",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 10,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                    "signal_id": "ml_imports",
+                    "signal_name": "Machine learning library usage",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 0,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                    "signal_id": "ml_imports",
+                    "signal_name": "Machine learning library usage",
+                    "location_status": "traceable_to_notebook_cell"
+                },
+                {
+                    "source_file": "KNN_Demo.ipynb",
+                    "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                    "evidence_type": "Notebook code cell",
+                    "cell_index": 12,
+                    "line_start": null,
+                    "line_end": null,
+                    "text": "metrics.accuracy_score(y_test, pred2)",
+                    "signal_id": "evaluation",
+                    "signal_name": "Model evaluation metrics",
+                    "location_status": "traceable_to_notebook_cell"
+                }
+            ]
+        },
+        {
+            "capability": "Software Engineering",
+            "validation_status": "no_deterministic_evidence",
+            "deterministic_status": "Insufficient evidence",
+            "detected_signal_count": 0,
+            "evidence_item_count": 0,
+            "traceable_evidence_count": 0,
+            "untraceable_evidence_count": 0,
+            "ai_claim_count": 1,
+            "claim_review_status": "unverified",
+            "message": "No supporting evidence was found in the deterministic assessment.",
+            "ai_claims_for_review": [
+                "No evidence found in the repository"
+            ],
+            "evidence": []
+        },
+        {
+            "capability": "AI Development",
+            "validation_status": "no_deterministic_evidence",
+            "deterministic_status": "Insufficient evidence",
+            "detected_signal_count": 0,
+            "evidence_item_count": 0,
+            "traceable_evidence_count": 0,
+            "untraceable_evidence_count": 0,
+            "ai_claim_count": 1,
+            "claim_review_status": "unverified",
+            "message": "No supporting evidence was found in the deterministic assessment.",
+            "ai_claims_for_review": [
+                "No evidence found in the repository"
+            ],
+            "evidence": []
+        }
+    ],
+    "limitations": [
+        "Evidence availability does not prove an AI claim is true.",
+        "Natural-language claims require semantic or human review.",
+        "Static evidence inspection does not execute the repository code.",
+        "Source references do not independently establish code authorship.",
+        "A missing repository signal does not prove a developer lacks a skill."
+    ]
+}

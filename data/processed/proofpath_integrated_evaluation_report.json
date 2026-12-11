@@ -1,0 +1,156 @@
+{
+    "generated_at": "2026-12-11T16:55:13.556414+00:00",
+    "project": "ProofPath AI",
+    "report_type": "PROOFPATH_INTEGRATED_EVALUATION_REPORT",
+    "pipeline_version": "Human Review Integration V1",
+    "overall_status": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+            "Some AI claims require manual review."
+        ],
+        "interpretation": "All configured evaluation checks completed. This does not certify the truth of AI-generated claims or professional competence."
+    },
+    "evaluation_summary": {
+        "evidence_validation": {
+            "evidence_coverage_rate": 60.0,
+            "source_traceability_rate": 100.0,
+            "total_evidence_items": 16,
+            "traceable_evidence_items": 16
+        },
+        "grounding_validation": {
+            "total_claims": 10,
+            "supported_claims": 5,
+            "partially_supported_claims": 3,
+            "unverified_claims": 0,
+            "manual_review_claims": 2,
+            "supported_rate": 50.0
+        },
+        "consistency_validation": {
+            "total_capabilities_compared": 5,
+            "consistent_capabilities": 5,
+            "potential_conflicts": 0,
+            "manual_review_required": 0,
+            "consistency_rate": 100.0
+        }
+    },
+    "individual_reports": {
+        "evidence_validator": "data\\processed\\proofpath_evaluation_report.json",
+        "grounding_validator": "data\\processed\\proofpath_grounding_report.json",
+        "consistency_validator": "data\\processed\\proofpath_consistency_report.json"
+    },
+    "evaluation_limitations": [
+        "Evidence coverage is not a measure of developer competence.",
+        "Source traceability does not prove that a claim is true.",
+        "Grounding validation uses configured evidence patterns.",
+        "Consistency validation compares interpretations, not factual accuracy.",
+        "Manual review remains important for ambiguous or high-impact claims.",
+        "Insufficient repository evidence does not mean the developer lacks a skill."
+    ],
+    "integrated_at": "2026-12-11T16:55:20.548046+00:00",
+    "automated_evaluation": {
+        "original_overall_status": {
+            "status": "REVIEW_REQUIRED",
+            "issues": [
+                "Some AI claims require manual review."
+            ],
+            "interpretation": "All configured evaluation checks completed. This does not certify the truth of AI-generated claims or professional competence."
+        },
+        "evaluation_summary": {
+            "evidence_validation": {
+                "evidence_coverage_rate": 60.0,
+                "source_traceability_rate": 100.0,
+                "total_evidence_items": 16,
+                "traceable_evidence_items": 16
+            },
+            "grounding_validation": {
+                "total_claims": 10,
+                "supported_claims": 5,
+                "partially_supported_claims": 3,
+                "unverified_claims": 0,
+                "manual_review_claims": 2,
+                "supported_rate": 50.0
+            },
+            "consistency_validation": {
+                "total_capabilities_compared": 5,
+                "consistent_capabilities": 5,
+                "potential_conflicts": 0,
+                "manual_review_required": 0,
+                "consistency_rate": 100.0
+            }
+        },
+        "individual_reports": {
+            "evidence_validator": "data\\processed\\proofpath_evaluation_report.json",
+            "grounding_validator": "data\\processed\\proofpath_grounding_report.json",
+            "consistency_validator": "data\\processed\\proofpath_consistency_report.json"
+        }
+    },
+    "human_review": {
+        "review_source": "data\\processed\\ai_claim_review_queue.csv",
+        "summary": {
+            "total_claims_for_human_review": 2,
+            "completed_reviews": 2,
+            "pending_reviews": 0,
+            "accepted_claims": 0,
+            "rejected_claims": 0,
+            "needs_more_evidence": 2,
+            "review_completion_rate": 100.0,
+            "all_reviews_completed": true
+        },
+        "integrated_claims": [
+            {
+                "claim_id": "228476881AED8398",
+                "capability": "Software Engineering",
+                "claim": "No evidence found in the repository",
+                "automated_grounding_status": "manual_review_required",
+                "human_review": {
+                    "status": "NEEDS_MORE_EVIDENCE",
+                    "reviewer": "Arnab",
+                    "reviewer_notes": "The inspected repository contains limited evidence, primarily a README and a Jupyter Notebook. No configured software engineering signals were identified in the inspected files. However, this does not establish that the developer lacks software engineering capability. Additional repositories or project artefacts are required for a broader assessment.",
+                    "reviewed_at": "2026-12-11T15:09:14.400528+00:00",
+                    "created_at": "2026-12-11T14:47:24.857231+00:00"
+                },
+                "concept_coverage": "0.0",
+                "concept_results": "[]",
+                "supporting_sources": "[]"
+            },
+            {
+                "claim_id": "601E1FE86C2D6E0A",
+                "capability": "AI Development",
+                "claim": "No evidence found in the repository",
+                "automated_grounding_status": "manual_review_required",
+                "human_review": {
+                    "status": "NEEDS_MORE_EVIDENCE",
+                    "reviewer": "Arnab",
+                    "reviewer_notes": "The inspected repository does not contain configured evidence demonstrating AI development activities such as AI model integration, embeddings, semantic search, or retrieval-based workflows. However, this does not establish that the developer lacks AI development capability. Additional project repositories or relevant artefacts are needed for a broader assessment.",
+                    "reviewed_at": "2026-12-11T15:12:30.984701+00:00",
+                    "created_at": "2026-12-11T14:47:24.857231+00:00"
+                },
+                "concept_coverage": "0.0",
+                "concept_results": "[]",
+                "supporting_sources": "[]"
+            }
+        ],
+        "status": {
+            "status": "HUMAN_REVIEW_COMPLETED_WITH_OPEN_EVIDENCE_REQUESTS",
+            "interpretation": "All flagged claims have received human decisions, but some require additional evidence.",
+            "human_review_completed": true,
+            "evidence_requests_outstanding": 2
+        }
+    },
+    "integrated_overview": {
+        "automated_evaluation_status": "REVIEW_REQUIRED",
+        "human_review_status": "HUMAN_REVIEW_COMPLETED_WITH_OPEN_EVIDENCE_REQUESTS",
+        "total_human_review_claims": 2,
+        "completed_human_reviews": 2,
+        "pending_human_reviews": 0,
+        "evidence_requests_outstanding": 2,
+        "review_completion_rate": 100.0
+    },
+    "integration_limitations": [
+        "Human review decisions represent reviewer judgments about the available repository evidence.",
+        "NEEDS_MORE_EVIDENCE means the available evidence was insufficient for a broader conclusion.",
+        "A human review decision does not independently certify professional competence.",
+        "Automated evaluation results are preserved separately from human review decisions.",
+        "The integration includes claims present in the AI human-review queue; it does not imply that all repository capabilities were individually reviewed by a human."
+    ]
+}

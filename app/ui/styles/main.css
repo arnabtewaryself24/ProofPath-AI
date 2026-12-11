@@ -1,0 +1,230 @@
+
+/* =========================================================
+   PROOFPATH AI — REPOSITORY INTELLIGENCE DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+    --pp-bg: #0b1120;
+    --pp-surface: #111c30;
+    --pp-card: #152239;
+    --pp-card-hover: #1b2c47;
+    --pp-border: #2a3c58;
+    --pp-blue: #60a5fa;
+    --pp-blue-light: #93c5fd;
+    --pp-text: #f1f5f9;
+    --pp-muted: #94a3b8;
+    --pp-green: #34d399;
+    --pp-yellow: #fbbf24;
+    --pp-red: #fb7185;
+}
+
+/* Main application */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: var(--pp-bg) !important;
+    color: var(--pp-text) !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(11, 17, 32, 0.95) !important;
+}
+
+/* Main content spacing */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Typography */
+
+h1, h2, h3, h4 {
+    color: var(--pp-text) !important;
+    letter-spacing: -0.4px;
+}
+
+.ri-title {
+    color: var(--pp-blue) !important;
+    font-size: 38px;
+    font-weight: 850;
+    letter-spacing: -1.2px;
+    margin-bottom: 5px;
+}
+
+.ri-subtitle {
+    color: var(--pp-muted) !important;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.ri-section {
+    color: var(--pp-blue) !important;
+    font-size: 23px;
+    font-weight: 750;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #101a2b !important;
+    border-right: 1px solid var(--pp-border);
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label {
+    color: var(--pp-text) !important;
+}
+
+/* Metric cards */
+
+div[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #172943,
+        #111c30
+    ) !important;
+    border: 1px solid var(--pp-border) !important;
+    border-radius: 14px !important;
+    padding: 19px 20px !important;
+    min-height: 112px;
+    transition: border-color 0.2s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    border-color: var(--pp-blue) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--pp-muted) !important;
+    font-size: 13px !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--pp-text) !important;
+    font-size: 29px !important;
+    font-weight: 750 !important;
+}
+
+/* Containers and capability panels */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--pp-surface) !important;
+    border: 1px solid var(--pp-border) !important;
+    border-radius: 15px !important;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: #45658e !important;
+}
+
+/* Input fields */
+
+div[data-testid="stTextInput"] input {
+    background: #111c30 !important;
+    color: var(--pp-text) !important;
+    border: 1px solid var(--pp-border) !important;
+    border-radius: 10px !important;
+    min-height: 46px;
+}
+
+div[data-testid="stTextInput"] input:focus {
+    border-color: var(--pp-blue) !important;
+    box-shadow: 0 0 0 1px var(--pp-blue) !important;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] > button {
+    background: linear-gradient(
+        110deg,
+        #2563eb,
+        #3b82f6
+    ) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    min-height: 44px;
+    font-weight: 650 !important;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover {
+    filter: brightness(1.13);
+    transform: translateY(-1px);
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    background: var(--pp-surface) !important;
+    border: 1px solid var(--pp-border) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--pp-text) !important;
+    font-weight: 600;
+}
+
+/* Status messages */
+
+[data-testid="stAlert"] {
+    border-radius: 11px !important;
+    border: 1px solid var(--pp-border) !important;
+}
+
+/* Links */
+
+.stApp a {
+    color: var(--pp-blue-light) !important;
+    text-decoration: none;
+}
+
+.stApp a:hover {
+    text-decoration: underline;
+}
+
+/* Dividers */
+
+hr {
+    border-color: var(--pp-border) !important;
+}
+
+/* Code blocks */
+
+[data-testid="stCodeBlock"] {
+    border: 1px solid var(--pp-border);
+    border-radius: 10px;
+}
+
+/* Captions */
+
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: var(--pp-muted) !important;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .ri-title {
+        font-size: 29px;
+    }
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

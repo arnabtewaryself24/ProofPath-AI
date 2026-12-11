@@ -1,0 +1,49 @@
+{
+    "generated_at": "2026-12-11T16:55:13.556414+00:00",
+    "project": "ProofPath AI",
+    "report_type": "Master Evaluation Report",
+    "pipeline_version": "1.0",
+    "overall_status": {
+        "status": "REVIEW_REQUIRED",
+        "issues": [
+            "Some AI claims require manual review."
+        ],
+        "interpretation": "All configured evaluation checks completed. This does not certify the truth of AI-generated claims or professional competence."
+    },
+    "evaluation_summary": {
+        "evidence_validation": {
+            "evidence_coverage_rate": 60.0,
+            "source_traceability_rate": 100.0,
+            "total_evidence_items": 16,
+            "traceable_evidence_items": 16
+        },
+        "grounding_validation": {
+            "total_claims": 10,
+            "supported_claims": 5,
+            "partially_supported_claims": 3,
+            "unverified_claims": 0,
+            "manual_review_claims": 2,
+            "supported_rate": 50.0
+        },
+        "consistency_validation": {
+            "total_capabilities_compared": 5,
+            "consistent_capabilities": 5,
+            "potential_conflicts": 0,
+            "manual_review_required": 0,
+            "consistency_rate": 100.0
+        }
+    },
+    "individual_reports": {
+        "evidence_validator": "data\\processed\\proofpath_evaluation_report.json",
+        "grounding_validator": "data\\processed\\proofpath_grounding_report.json",
+        "consistency_validator": "data\\processed\\proofpath_consistency_report.json"
+    },
+    "evaluation_limitations": [
+        "Evidence coverage is not a measure of developer competence.",
+        "Source traceability does not prove that a claim is true.",
+        "Grounding validation uses configured evidence patterns.",
+        "Consistency validation compares interpretations, not factual accuracy.",
+        "Manual review remains important for ambiguous or high-impact claims.",
+        "Insufficient repository evidence does not mean the developer lacks a skill."
+    ]
+}

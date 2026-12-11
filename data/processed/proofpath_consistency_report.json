@@ -1,0 +1,87 @@
+{
+    "generated_at": "2026-12-11T16:55:13.554541+00:00",
+    "validator": "ProofPath AI Consistency Validator",
+    "validator_version": "1.0",
+    "summary": {
+        "total_capabilities_compared": 5,
+        "consistent_capabilities": 5,
+        "potential_conflicts": 0,
+        "manual_review_required": 0,
+        "consistency_rate": 100.0,
+        "note": "Consistency rate measures agreement between two assessment outputs. It is not a measure of model accuracy or developer skill."
+    },
+    "capability_results": [
+        {
+            "capability": "AI Development",
+            "deterministic_status": "Insufficient evidence",
+            "deterministic_signal_count": 0,
+            "ai_interpretation": "There is insufficient evidence in the repository to evaluate AI development capabilities.",
+            "ai_classification": "absence",
+            "ai_matched_patterns": [
+                "\\binsufficient evidence\\b"
+            ],
+            "consistency_status": "consistent",
+            "reason": "Both assessments indicate that sufficient repository evidence was not found.",
+            "classification_reason": "Gemini indicates that evidence is absent or insufficient."
+        },
+        {
+            "capability": "Data Analysis",
+            "deterministic_status": "Evidence found",
+            "deterministic_signal_count": 3,
+            "ai_interpretation": "Evidence shows foundational data analysis skills, including DataFrame creation, checking for missing values, replacing categorical indicators, and data visualisation.",
+            "ai_classification": "positive",
+            "ai_matched_patterns": [
+                "what_the_evidence_shows is not empty"
+            ],
+            "consistency_status": "consistent",
+            "reason": "Gemini's interpretation is compatible with the deterministic finding that evidence was found.",
+            "classification_reason": "Gemini provides evidence descriptions but no clear assessment phrase."
+        },
+        {
+            "capability": "Machine Learning",
+            "deterministic_status": "Evidence found",
+            "deterministic_signal_count": 7,
+            "ai_interpretation": "The developer successfully implements a standard machine learning workflow using scikit-learn, featuring data splitting, feature scaling, model training, prediction, and accuracy evaluation.",
+            "ai_classification": "positive",
+            "ai_matched_patterns": [
+                "what_the_evidence_shows is not empty"
+            ],
+            "consistency_status": "consistent",
+            "reason": "Gemini's interpretation is compatible with the deterministic finding that evidence was found.",
+            "classification_reason": "Gemini provides evidence descriptions but no clear assessment phrase."
+        },
+        {
+            "capability": "Python Programming",
+            "deterministic_status": "Partial evidence",
+            "deterministic_signal_count": 1,
+            "ai_interpretation": "The developer shows partial evidence of Python programming through script-style notebook cells utilising standard data science libraries.",
+            "ai_classification": "partial",
+            "ai_matched_patterns": [
+                "\\bpartial evidence\\b"
+            ],
+            "consistency_status": "consistent",
+            "reason": "Gemini's interpretation does not directly contradict the deterministic finding of partial evidence.",
+            "classification_reason": "Gemini describes limited or partial evidence."
+        },
+        {
+            "capability": "Software Engineering",
+            "deterministic_status": "Insufficient evidence",
+            "deterministic_signal_count": 0,
+            "ai_interpretation": "There is insufficient evidence in the repository to evaluate software engineering capabilities.",
+            "ai_classification": "absence",
+            "ai_matched_patterns": [
+                "\\binsufficient evidence\\b"
+            ],
+            "consistency_status": "consistent",
+            "reason": "Both assessments indicate that sufficient repository evidence was not found.",
+            "classification_reason": "Gemini indicates that evidence is absent or insufficient."
+        }
+    ],
+    "limitations": [
+        "This validator uses phrase patterns and deterministic status comparisons.",
+        "It does not independently establish whether Gemini's claims are true.",
+        "A consistent result does not prove that a capability is professionally mastered.",
+        "Ambiguous or strong proficiency claims may require human review.",
+        "The comparison is limited to the repository evidence collected by ProofPath AI."
+    ]
+}

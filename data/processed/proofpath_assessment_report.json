@@ -1,0 +1,1601 @@
+{
+    "product": "ProofPath AI",
+    "report_type": "INTEGRATED_REPOSITORY_ASSESSMENT",
+    "repository": {
+        "name": "arnabtewaryself24/KNN-Demo",
+        "description": null,
+        "default_branch": "main",
+        "url": "https://github.com/arnabtewaryself24/KNN-Demo",
+        "stars": 0,
+        "language": "Jupyter Notebook"
+    },
+    "collection_summary": {
+        "discovered_files": 2,
+        "notebooks_discovered": 1,
+        "python_files_discovered": 0,
+        "total_files": 2,
+        "total_evidence_items": 13,
+        "collected_files": [
+            "README.md",
+            "KNN_Demo.ipynb"
+        ],
+        "failed_files": []
+    },
+    "capability_assessment": {
+        "assessment_type": "HYBRID_CAPABILITY_ASSESSMENT",
+        "model": "all-MiniLM-L6-v2",
+        "assessment_method": {
+            "semantic_matching": true,
+            "deterministic_signal_detection": true,
+            "cross_cell_evidence_aggregation": true,
+            "all_signal_bearing_evidence_retained": true
+        },
+        "assessments": [
+            {
+                "capability": "Python Programming",
+                "status": "Partial evidence",
+                "best_similarity": 0.1982,
+                "total_signals_found": 1,
+                "stronger_signals_found": 0,
+                "detected_signals": [
+                    {
+                        "signal_id": "python_imports",
+                        "name": "Python library imports",
+                        "label": "Python library imports",
+                        "matched_terms": [
+                            "from sklearn"
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 0,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            }
+                        ]
+                    }
+                ],
+                "explanation": "Found 1 implementation signal(s), but the evidence is not yet sufficient for broader coverage of this capability.",
+                "supporting_evidence": [
+                    {
+                        "capability": "Python Programming",
+                        "similarity": 0.1982,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.286,
+                        "matched_signals": [
+                            {
+                                "signal_id": "python_imports",
+                                "name": "Python library imports",
+                                "label": "Python library imports",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 9,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Python Programming",
+                        "similarity": 0.158,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.272,
+                        "matched_signals": [
+                            {
+                                "signal_id": "python_imports",
+                                "name": "Python library imports",
+                                "label": "Python library imports",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 10,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Python Programming",
+                        "similarity": 0.1443,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.2672,
+                        "matched_signals": [
+                            {
+                                "signal_id": "python_imports",
+                                "name": "Python library imports",
+                                "label": "Python library imports",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 7,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Python Programming",
+                        "similarity": 0.1363,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.2644,
+                        "matched_signals": [
+                            {
+                                "signal_id": "python_imports",
+                                "name": "Python library imports",
+                                "label": "Python library imports",
+                                "matched_terms": [
+                                    "import numpy",
+                                    "import pandas",
+                                    "from sklearn",
+                                    "import matplotlib",
+                                    "import seaborn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 0,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Python Programming",
+                        "similarity": 0.0952,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.25,
+                        "matched_signals": [
+                            {
+                                "signal_id": "python_imports",
+                                "name": "Python library imports",
+                                "label": "Python library imports",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 6,
+                        "line_start": null,
+                        "line_end": null
+                    }
+                ],
+                "evidence_count": 5
+            },
+            {
+                "capability": "Data Analysis",
+                "status": "Evidence found",
+                "best_similarity": 0.2579,
+                "total_signals_found": 3,
+                "stronger_signals_found": 1,
+                "detected_signals": [
+                    {
+                        "signal_id": "pandas",
+                        "name": "Pandas data manipulation",
+                        "label": "Pandas data manipulation",
+                        "matched_terms": [
+                            "pd.dataframe"
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 2,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "data_cleaning",
+                        "name": "Data cleaning",
+                        "label": "Data cleaning",
+                        "matched_terms": [
+                            "replace("
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 2,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 5,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df.isnull().sum()"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "visualization",
+                        "name": "Data visualisation",
+                        "label": "Data visualisation",
+                        "matched_terms": [
+                            "sns."
+                        ],
+                        "strong": true,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 4,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "sns.pairplot(data = df, hue = 'wine class', palette ='Set2')"
+                            }
+                        ]
+                    }
+                ],
+                "explanation": "Found 3 distinct implementation signals, including 1 stronger evidence signal(s). Inspect the cited sources to understand the demonstrated work.",
+                "supporting_evidence": [
+                    {
+                        "capability": "Data Analysis",
+                        "similarity": 0.1475,
+                        "signal_strength": 0.6667,
+                        "hybrid_score": 0.485,
+                        "matched_signals": [
+                            {
+                                "signal_id": "pandas",
+                                "name": "Pandas data manipulation",
+                                "label": "Pandas data manipulation",
+                                "matched_terms": [
+                                    "pd.dataframe"
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "data_cleaning",
+                                "name": "Data cleaning",
+                                "label": "Data cleaning",
+                                "matched_terms": [
+                                    "replace("
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 2,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Data Analysis",
+                        "similarity": 0.1606,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.2729,
+                        "matched_signals": [
+                            {
+                                "signal_id": "data_cleaning",
+                                "name": "Data cleaning",
+                                "label": "Data cleaning",
+                                "matched_terms": [
+                                    "isnull"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "df.isnull().sum()",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 5,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Data Analysis",
+                        "similarity": 0.1295,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.262,
+                        "matched_signals": [
+                            {
+                                "signal_id": "visualization",
+                                "name": "Data visualisation",
+                                "label": "Data visualisation",
+                                "matched_terms": [
+                                    "sns."
+                                ],
+                                "strong": true
+                            }
+                        ],
+                        "text": "sns.pairplot(data = df, hue = 'wine class', palette ='Set2')",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 4,
+                        "line_start": null,
+                        "line_end": null
+                    }
+                ],
+                "evidence_count": 3
+            },
+            {
+                "capability": "Machine Learning",
+                "status": "Evidence found",
+                "best_similarity": 0.2479,
+                "total_signals_found": 7,
+                "stronger_signals_found": 1,
+                "detected_signals": [
+                    {
+                        "signal_id": "knn",
+                        "name": "K-Nearest Neighbours implementation",
+                        "label": "K-Nearest Neighbours implementation",
+                        "matched_terms": [
+                            "kneighborsclassifier",
+                            "kneighbors"
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "model_training",
+                        "name": "Model training",
+                        "label": "Model training",
+                        "matched_terms": [
+                            ".fit("
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "prediction",
+                        "name": "Model prediction",
+                        "label": "Model prediction",
+                        "matched_terms": [
+                            ".predict("
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "ml_imports",
+                        "name": "Machine learning library usage",
+                        "label": "Machine learning library usage",
+                        "matched_terms": [
+                            "from sklearn",
+                            "sklearn."
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 0,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "train_test_split",
+                        "name": "Training and testing data separation",
+                        "label": "Training and testing data separation",
+                        "matched_terms": [
+                            "train_test_split"
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "evaluation",
+                        "name": "Model evaluation metrics",
+                        "label": "Model evaluation metrics",
+                        "matched_terms": [
+                            "accuracy_score"
+                        ],
+                        "strong": true,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 12,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "metrics.accuracy_score(y_test, pred2)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal_id": "scaling",
+                        "name": "Feature scaling",
+                        "label": "Feature scaling",
+                        "matched_terms": [
+                            "standardscaler"
+                        ],
+                        "strong": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            }
+                        ]
+                    }
+                ],
+                "explanation": "Found 7 distinct implementation signals, including 1 stronger evidence signal(s). Inspect the cited sources to understand the demonstrated work.",
+                "supporting_evidence": [
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.2479,
+                        "signal_strength": 1.0,
+                        "hybrid_score": 0.7368,
+                        "matched_signals": [
+                            {
+                                "signal_id": "knn",
+                                "name": "K-Nearest Neighbours implementation",
+                                "label": "K-Nearest Neighbours implementation",
+                                "matched_terms": [
+                                    "kneighborsclassifier",
+                                    "kneighbors"
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "model_training",
+                                "name": "Model training",
+                                "label": "Model training",
+                                "matched_terms": [
+                                    ".fit("
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "prediction",
+                                "name": "Model prediction",
+                                "label": "Model prediction",
+                                "matched_terms": [
+                                    ".predict("
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 11,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.2361,
+                        "signal_strength": 1.0,
+                        "hybrid_score": 0.7326,
+                        "matched_signals": [
+                            {
+                                "signal_id": "knn",
+                                "name": "K-Nearest Neighbours implementation",
+                                "label": "K-Nearest Neighbours implementation",
+                                "matched_terms": [
+                                    "kneighborsclassifier",
+                                    "kneighbors"
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "model_training",
+                                "name": "Model training",
+                                "label": "Model training",
+                                "matched_terms": [
+                                    ".fit("
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "prediction",
+                                "name": "Model prediction",
+                                "label": "Model prediction",
+                                "matched_terms": [
+                                    ".predict("
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 8,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1801,
+                        "signal_strength": 0.6667,
+                        "hybrid_score": 0.4964,
+                        "matched_signals": [
+                            {
+                                "signal_id": "ml_imports",
+                                "name": "Machine learning library usage",
+                                "label": "Machine learning library usage",
+                                "matched_terms": [
+                                    "from sklearn",
+                                    "sklearn."
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "train_test_split",
+                                "name": "Training and testing data separation",
+                                "label": "Training and testing data separation",
+                                "matched_terms": [
+                                    "train_test_split"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 6,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1579,
+                        "signal_strength": 0.6667,
+                        "hybrid_score": 0.4886,
+                        "matched_signals": [
+                            {
+                                "signal_id": "ml_imports",
+                                "name": "Machine learning library usage",
+                                "label": "Machine learning library usage",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "evaluation",
+                                "name": "Model evaluation metrics",
+                                "label": "Model evaluation metrics",
+                                "matched_terms": [
+                                    "accuracy_score"
+                                ],
+                                "strong": true
+                            }
+                        ],
+                        "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 9,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1053,
+                        "signal_strength": 0.6667,
+                        "hybrid_score": 0.4702,
+                        "matched_signals": [
+                            {
+                                "signal_id": "ml_imports",
+                                "name": "Machine learning library usage",
+                                "label": "Machine learning library usage",
+                                "matched_terms": [
+                                    "from sklearn",
+                                    "sklearn."
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "scaling",
+                                "name": "Feature scaling",
+                                "label": "Feature scaling",
+                                "matched_terms": [
+                                    "standardscaler"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 10,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1014,
+                        "signal_strength": 0.6667,
+                        "hybrid_score": 0.4688,
+                        "matched_signals": [
+                            {
+                                "signal_id": "ml_imports",
+                                "name": "Machine learning library usage",
+                                "label": "Machine learning library usage",
+                                "matched_terms": [
+                                    "from sklearn",
+                                    "sklearn."
+                                ],
+                                "strong": false
+                            },
+                            {
+                                "signal_id": "knn",
+                                "name": "K-Nearest Neighbours implementation",
+                                "label": "K-Nearest Neighbours implementation",
+                                "matched_terms": [
+                                    "kneighborsclassifier",
+                                    "kneighbors"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 7,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1629,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.2737,
+                        "matched_signals": [
+                            {
+                                "signal_id": "evaluation",
+                                "name": "Model evaluation metrics",
+                                "label": "Model evaluation metrics",
+                                "matched_terms": [
+                                    "accuracy_score"
+                                ],
+                                "strong": true
+                            }
+                        ],
+                        "text": "metrics.accuracy_score(y_test, pred2)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 12,
+                        "line_start": null,
+                        "line_end": null
+                    },
+                    {
+                        "capability": "Machine Learning",
+                        "similarity": 0.1146,
+                        "signal_strength": 0.3333,
+                        "hybrid_score": 0.2568,
+                        "matched_signals": [
+                            {
+                                "signal_id": "ml_imports",
+                                "name": "Machine learning library usage",
+                                "label": "Machine learning library usage",
+                                "matched_terms": [
+                                    "from sklearn"
+                                ],
+                                "strong": false
+                            }
+                        ],
+                        "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "evidence_type": "Notebook code cell",
+                        "cell_index": 0,
+                        "line_start": null,
+                        "line_end": null
+                    }
+                ],
+                "evidence_count": 8
+            },
+            {
+                "capability": "Software Engineering",
+                "status": "Insufficient evidence",
+                "best_similarity": 0.0392,
+                "total_signals_found": 0,
+                "stronger_signals_found": 0,
+                "detected_signals": [],
+                "explanation": "No configured implementation signals were detected in the inspected evidence. This does not mean the developer lacks this capability.",
+                "supporting_evidence": [],
+                "evidence_count": 0
+            },
+            {
+                "capability": "AI Development",
+                "status": "Insufficient evidence",
+                "best_similarity": 0.1048,
+                "total_signals_found": 0,
+                "stronger_signals_found": 0,
+                "detected_signals": [],
+                "explanation": "No configured implementation signals were detected in the inspected evidence. This does not mean the developer lacks this capability.",
+                "supporting_evidence": [],
+                "evidence_count": 0
+            }
+        ],
+        "limitations": [
+            "Similarity is a retrieval signal, not a probability of proficiency.",
+            "Configured patterns are indicators, not proof of competence.",
+            "The rubric requires evaluation against manually reviewed examples.",
+            "Repository evidence does not independently establish authorship.",
+            "Only the supplied evidence items are considered.",
+            "Insufficient evidence does not mean absence of ability."
+        ]
+    },
+    "explanations": {
+        "report_type": "PROOFPATH_EVIDENCE_EXPLANATION",
+        "assessment_type": "HYBRID_CAPABILITY_ASSESSMENT",
+        "explanation_method": "Evidence-grounded rule-based explanations",
+        "capabilities_assessed": 5,
+        "capabilities": [
+            {
+                "capability": "Python Programming",
+                "status": "Partial evidence",
+                "summary": "The repository contains some evidence associated with Python Programming, but additional implementation evidence would improve coverage.",
+                "capability_description": "Python programming involves writing reusable, structured code and using appropriate libraries.",
+                "detected_signal_count": 1,
+                "demonstrated_strengths": [
+                    {
+                        "signal": "Python library imports",
+                        "explanation": "The repository imports Python libraries.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 0,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            }
+                        ]
+                    }
+                ],
+                "evidence_gaps": [
+                    "Practise writing reusable functions and classes.",
+                    "Organise projects into separate Python modules.",
+                    "Add exception handling and automated tests."
+                ],
+                "learning_recommendations": [
+                    "Practise writing reusable functions and classes.",
+                    "Organise projects into separate Python modules.",
+                    "Add exception handling and automated tests."
+                ],
+                "technical_observations": [
+                    {
+                        "type": "Potential preprocessing issue",
+                        "severity": "Review recommended",
+                        "finding": "The test data appears to be passed through fit_transform(). This may fit a separate scaler on the test set.",
+                        "recommendation": "Fit the scaler on training data using fit_transform(), then transform test data using the same fitted scaler.",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 10
+                    }
+                ],
+                "source_files": [
+                    "KNN_Demo.ipynb"
+                ],
+                "source_links": [
+                    "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb"
+                ],
+                "evidence_locations": [
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 9,
+                        "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                        "signal": "Python library imports"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 10,
+                        "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                        "signal": "Python library imports"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 7,
+                        "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                        "signal": "Python library imports"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 0,
+                        "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                        "signal": "Python library imports"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 6,
+                        "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                        "signal": "Python library imports"
+                    }
+                ],
+                "best_similarity": 0.1982,
+                "limitations": [
+                    "Detected signals are indicators, not proof of proficiency.",
+                    "Static pattern inspection does not execute or test source code.",
+                    "Repository evidence does not independently establish authorship.",
+                    "Recommendations are based only on the inspected evidence."
+                ]
+            },
+            {
+                "capability": "Data Analysis",
+                "status": "Evidence found",
+                "summary": "The repository contains implementation evidence associated with Data Analysis. 3 distinct configured signals were detected.",
+                "capability_description": "Data analysis involves preparing, exploring, transforming and communicating insights from data.",
+                "detected_signal_count": 3,
+                "demonstrated_strengths": [
+                    {
+                        "signal": "Pandas data manipulation",
+                        "explanation": "The repository uses Pandas for data manipulation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 2,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Data cleaning",
+                        "explanation": "The code contains data-cleaning operations.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 2,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 5,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "df.isnull().sum()"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Data visualisation",
+                        "explanation": "The repository contains data visualisation operations.",
+                        "stronger_signal": true,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 4,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "sns.pairplot(data = df, hue = 'wine class', palette ='Set2')"
+                            }
+                        ]
+                    }
+                ],
+                "evidence_gaps": [],
+                "learning_recommendations": [
+                    "Practise handling missing values and duplicate records.",
+                    "Perform exploratory data analysis using Pandas.",
+                    "Create meaningful visualisations and explain findings."
+                ],
+                "technical_observations": [],
+                "source_files": [
+                    "KNN_Demo.ipynb"
+                ],
+                "source_links": [
+                    "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb"
+                ],
+                "evidence_locations": [
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 2,
+                        "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])",
+                        "signal": "Pandas data manipulation"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 2,
+                        "text": "df = pd.DataFrame(X,columns= data.feature_names)\ndf[\"wine class\"] = data.target\ndf[\"wine class\"] = df['wine class'].replace(to_replace= [0,1,2], value = ['class_0', 'class_1', 'class_2'])",
+                        "signal": "Data cleaning"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 5,
+                        "text": "df.isnull().sum()",
+                        "signal": "Data cleaning"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 4,
+                        "text": "sns.pairplot(data = df, hue = 'wine class', palette ='Set2')",
+                        "signal": "Data visualisation"
+                    }
+                ],
+                "best_similarity": 0.2579,
+                "limitations": [
+                    "Detected signals are indicators, not proof of proficiency.",
+                    "Static pattern inspection does not execute or test source code.",
+                    "Repository evidence does not independently establish authorship.",
+                    "Recommendations are based only on the inspected evidence."
+                ]
+            },
+            {
+                "capability": "Machine Learning",
+                "status": "Evidence found",
+                "summary": "The repository contains implementation evidence associated with Machine Learning. 7 distinct configured signals were detected.",
+                "capability_description": "Machine learning involves preparing data, training models, generating predictions and evaluating results.",
+                "detected_signal_count": 7,
+                "demonstrated_strengths": [
+                    {
+                        "signal": "K-Nearest Neighbours implementation",
+                        "explanation": "The repository contains a K-Nearest Neighbours classifier or related implementation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Model training",
+                        "explanation": "The code contains a model-fitting operation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Model prediction",
+                        "explanation": "The code contains a prediction operation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 11,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 8,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Machine learning library usage",
+                        "explanation": "Detected implementation signal: Machine learning library usage.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 7,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 0,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Training and testing data separation",
+                        "explanation": "The data is separated into training and testing sets before model evaluation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 6,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Model evaluation metrics",
+                        "explanation": "The code contains model evaluation metrics.",
+                        "stronger_signal": true,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 9,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)"
+                            },
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 12,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "metrics.accuracy_score(y_test, pred2)"
+                            }
+                        ]
+                    },
+                    {
+                        "signal": "Feature scaling",
+                        "explanation": "The code contains a feature-scaling implementation.",
+                        "stronger_signal": false,
+                        "sources": [
+                            {
+                                "source_file": "KNN_Demo.ipynb",
+                                "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                                "evidence_type": "Notebook code cell",
+                                "cell_index": 10,
+                                "line_start": null,
+                                "line_end": null,
+                                "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)"
+                            }
+                        ]
+                    }
+                ],
+                "evidence_gaps": [],
+                "learning_recommendations": [
+                    "Practise feature engineering and preprocessing.",
+                    "Compare multiple algorithms using the same dataset.",
+                    "Use cross-validation to evaluate model stability.",
+                    "Document model performance and limitations."
+                ],
+                "technical_observations": [
+                    {
+                        "type": "Potential preprocessing issue",
+                        "severity": "Review recommended",
+                        "finding": "The test data appears to be passed through fit_transform(). This may fit a separate scaler on the test set.",
+                        "recommendation": "Fit the scaler on training data using fit_transform(), then transform test data using the same fitted scaler.",
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 10
+                    }
+                ],
+                "source_files": [
+                    "KNN_Demo.ipynb"
+                ],
+                "source_links": [
+                    "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb"
+                ],
+                "evidence_locations": [
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 11,
+                        "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)",
+                        "signal": "K-Nearest Neighbours implementation"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 8,
+                        "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)",
+                        "signal": "K-Nearest Neighbours implementation"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 7,
+                        "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                        "signal": "K-Nearest Neighbours implementation"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 11,
+                        "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)",
+                        "signal": "Model training"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 8,
+                        "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)",
+                        "signal": "Model training"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 11,
+                        "text": "knn1 = KNeighborsClassifier(n_neighbors = 7, metric = 'euclidean')\nknn1.fit(X_train, y_train)\npred2 = knn1.predict(X_test)",
+                        "signal": "Model prediction"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 8,
+                        "text": "knn = KNeighborsClassifier(n_neighbors = 7)\nknn.fit(X_train, y_train)\npred = knn.predict(X_test)",
+                        "signal": "Model prediction"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 6,
+                        "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                        "signal": "Machine learning library usage"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 9,
+                        "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                        "signal": "Machine learning library usage"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 10,
+                        "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                        "signal": "Machine learning library usage"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 7,
+                        "text": "from sklearn.neighbors import KNeighborsClassifier\n\nimport math\nmath.sqrt(len(y_test))",
+                        "signal": "Machine learning library usage"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 0,
+                        "text": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom sklearn import datasets\ndata = datasets.load_wine(as_frame= True)",
+                        "signal": "Machine learning library usage"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 6,
+                        "text": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test =train_test_split(X, y, test_size=0.3, random_state=1)",
+                        "signal": "Training and testing data separation"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 9,
+                        "text": "from sklearn import metrics\nmetrics.accuracy_score(y_test, pred)",
+                        "signal": "Model evaluation metrics"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 12,
+                        "text": "metrics.accuracy_score(y_test, pred2)",
+                        "signal": "Model evaluation metrics"
+                    },
+                    {
+                        "source_file": "KNN_Demo.ipynb",
+                        "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                        "cell_index": 10,
+                        "text": "from sklearn.preprocessing import StandardScaler\nsc = StandardScaler()\n\nX_train = sc.fit_transform(X_train)\nX_test  = sc.fit_transform(X_test)",
+                        "signal": "Feature scaling"
+                    }
+                ],
+                "best_similarity": 0.2479,
+                "limitations": [
+                    "Detected signals are indicators, not proof of proficiency.",
+                    "Static pattern inspection does not execute or test source code.",
+                    "Repository evidence does not independently establish authorship.",
+                    "Recommendations are based only on the inspected evidence."
+                ]
+            },
+            {
+                "capability": "Software Engineering",
+                "status": "Insufficient evidence",
+                "summary": "The inspected repository did not provide sufficient configured evidence for Software Engineering. This does not establish that the developer lacks this capability.",
+                "capability_description": "Software engineering involves building maintainable, testable and well-structured applications.",
+                "detected_signal_count": 0,
+                "demonstrated_strengths": [],
+                "evidence_gaps": [
+                    "Organise code into reusable modules.",
+                    "Write automated tests for important functionality.",
+                    "Document setup instructions and project architecture.",
+                    "Use Git branches and meaningful commit messages."
+                ],
+                "learning_recommendations": [
+                    "Organise code into reusable modules.",
+                    "Write automated tests for important functionality.",
+                    "Document setup instructions and project architecture.",
+                    "Use Git branches and meaningful commit messages."
+                ],
+                "technical_observations": [],
+                "source_files": [],
+                "source_links": [],
+                "evidence_locations": [],
+                "best_similarity": 0.0392,
+                "limitations": [
+                    "Detected signals are indicators, not proof of proficiency.",
+                    "Static pattern inspection does not execute or test source code.",
+                    "Repository evidence does not independently establish authorship.",
+                    "Recommendations are based only on the inspected evidence."
+                ]
+            },
+            {
+                "capability": "AI Development",
+                "status": "Insufficient evidence",
+                "summary": "The inspected repository did not provide sufficient configured evidence for AI Development. This does not establish that the developer lacks this capability.",
+                "capability_description": "AI development involves integrating AI models, embeddings, semantic retrieval and intelligent workflows.",
+                "detected_signal_count": 0,
+                "demonstrated_strengths": [],
+                "evidence_gaps": [
+                    "Build a small application using an AI model API.",
+                    "Experiment with text embeddings and semantic search.",
+                    "Build a retrieval-based application with source citations.",
+                    "Evaluate AI outputs for accuracy and grounding."
+                ],
+                "learning_recommendations": [
+                    "Build a small application using an AI model API.",
+                    "Experiment with text embeddings and semantic search.",
+                    "Build a retrieval-based application with source citations.",
+                    "Evaluate AI outputs for accuracy and grounding."
+                ],
+                "technical_observations": [],
+                "source_files": [],
+                "source_links": [],
+                "evidence_locations": [],
+                "best_similarity": 0.1048,
+                "limitations": [
+                    "Detected signals are indicators, not proof of proficiency.",
+                    "Static pattern inspection does not execute or test source code.",
+                    "Repository evidence does not independently establish authorship.",
+                    "Recommendations are based only on the inspected evidence."
+                ]
+            }
+        ],
+        "repository_limitations": [
+            "Similarity is a retrieval signal, not a probability of proficiency.",
+            "Configured patterns are indicators, not proof of competence.",
+            "The rubric requires evaluation against manually reviewed examples.",
+            "Repository evidence does not independently establish authorship.",
+            "Only the supplied evidence items are considered.",
+            "Insufficient evidence does not mean absence of ability."
+        ]
+    }
+}

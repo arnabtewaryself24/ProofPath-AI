@@ -1,0 +1,512 @@
+{
+    "validator": "ProofPath Grounding Validator",
+    "validator_version": "2.0",
+    "method": "Concept-based deterministic evidence matching",
+    "summary": {
+        "total_claims": 10,
+        "supported_claims": 5,
+        "partially_supported_claims": 3,
+        "unverified_claims": 0,
+        "manual_review_claims": 2,
+        "supported_rate": 50.0
+    },
+    "capability_results": [
+        {
+            "capability": "Python Programming",
+            "deterministic_status": "Partial evidence",
+            "evidence_item_count": 5,
+            "claim_count": 2,
+            "claims": [
+                {
+                    "claim": "Importing common libraries such as numpy, pandas, matplotlib, seaborn, and scikit-learn modules",
+                    "grounding_status": "partially_supported",
+                    "concept_count": 4,
+                    "matched_concept_count": 1,
+                    "concept_coverage": 0.25,
+                    "concept_results": [
+                        {
+                            "concept": "python_imports",
+                            "supported": true,
+                            "evidence_count": 5
+                        },
+                        {
+                            "concept": "pandas_dataframe",
+                            "supported": false,
+                            "evidence_count": 0
+                        },
+                        {
+                            "concept": "seaborn_visualization",
+                            "supported": false,
+                            "evidence_count": 0
+                        },
+                        {
+                            "concept": "reusable_code",
+                            "supported": false,
+                            "evidence_count": 0
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 9,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 10,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 7,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 0,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 6,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        }
+                    ],
+                    "message": "Some identified claim concepts have supporting evidence, but others remain unverified."
+                },
+                {
+                    "claim": "Executing basic mathematical operations and library function calls inside a Jupyter Notebook",
+                    "grounding_status": "partially_supported",
+                    "concept_count": 3,
+                    "matched_concept_count": 2,
+                    "concept_coverage": 0.6667,
+                    "concept_results": [
+                        {
+                            "concept": "python_imports",
+                            "supported": true,
+                            "evidence_count": 5
+                        },
+                        {
+                            "concept": "mathematical_operations",
+                            "supported": true,
+                            "evidence_count": 1
+                        },
+                        {
+                            "concept": "reusable_code",
+                            "supported": false,
+                            "evidence_count": 0
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 9,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 10,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 7,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 0,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 6,
+                            "line_start": null,
+                            "signal_id": "python_imports",
+                            "signal_name": "Python library imports"
+                        }
+                    ],
+                    "message": "Some identified claim concepts have supporting evidence, but others remain unverified."
+                }
+            ]
+        },
+        {
+            "capability": "Data Analysis",
+            "deterministic_status": "Evidence found",
+            "evidence_item_count": 4,
+            "claim_count": 3,
+            "claims": [
+                {
+                    "claim": "Creation of Pandas DataFrames from raw data arrays",
+                    "grounding_status": "supported",
+                    "concept_count": 1,
+                    "matched_concept_count": 1,
+                    "concept_coverage": 1.0,
+                    "concept_results": [
+                        {
+                            "concept": "pandas_dataframe",
+                            "supported": true,
+                            "evidence_count": 2
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 2,
+                            "line_start": null,
+                            "signal_id": "pandas",
+                            "signal_name": "Pandas data manipulation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 2,
+                            "line_start": null,
+                            "signal_id": "data_cleaning",
+                            "signal_name": "Data cleaning"
+                        }
+                    ],
+                    "message": "All identified claim concepts have matching repository evidence."
+                },
+                {
+                    "claim": "Checking for null values using DataFrame methods",
+                    "grounding_status": "supported",
+                    "concept_count": 2,
+                    "matched_concept_count": 2,
+                    "concept_coverage": 1.0,
+                    "concept_results": [
+                        {
+                            "concept": "pandas_dataframe",
+                            "supported": true,
+                            "evidence_count": 2
+                        },
+                        {
+                            "concept": "null_value_check",
+                            "supported": true,
+                            "evidence_count": 1
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 2,
+                            "line_start": null,
+                            "signal_id": "pandas",
+                            "signal_name": "Pandas data manipulation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 2,
+                            "line_start": null,
+                            "signal_id": "data_cleaning",
+                            "signal_name": "Data cleaning"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 5,
+                            "line_start": null,
+                            "signal_id": "data_cleaning",
+                            "signal_name": "Data cleaning"
+                        }
+                    ],
+                    "message": "All identified claim concepts have matching repository evidence."
+                },
+                {
+                    "claim": "Using Seaborn to generate pairplots grouped by target classes",
+                    "grounding_status": "partially_supported",
+                    "concept_count": 2,
+                    "matched_concept_count": 1,
+                    "concept_coverage": 0.5,
+                    "concept_results": [
+                        {
+                            "concept": "seaborn_visualization",
+                            "supported": true,
+                            "evidence_count": 1
+                        },
+                        {
+                            "concept": "reusable_code",
+                            "supported": false,
+                            "evidence_count": 0
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 4,
+                            "line_start": null,
+                            "signal_id": "visualization",
+                            "signal_name": "Data visualisation"
+                        }
+                    ],
+                    "message": "Some identified claim concepts have supporting evidence, but others remain unverified."
+                }
+            ]
+        },
+        {
+            "capability": "Machine Learning",
+            "deterministic_status": "Evidence found",
+            "evidence_item_count": 16,
+            "claim_count": 3,
+            "claims": [
+                {
+                    "claim": "Instantiating and fitting a KNeighborsClassifier model",
+                    "grounding_status": "supported",
+                    "concept_count": 2,
+                    "matched_concept_count": 2,
+                    "concept_coverage": 1.0,
+                    "concept_results": [
+                        {
+                            "concept": "knn_classifier",
+                            "supported": true,
+                            "evidence_count": 8
+                        },
+                        {
+                            "concept": "model_training",
+                            "supported": true,
+                            "evidence_count": 6
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 11,
+                            "line_start": null,
+                            "signal_id": "knn",
+                            "signal_name": "K-Nearest Neighbours implementation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 8,
+                            "line_start": null,
+                            "signal_id": "knn",
+                            "signal_name": "K-Nearest Neighbours implementation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 7,
+                            "line_start": null,
+                            "signal_id": "knn",
+                            "signal_name": "K-Nearest Neighbours implementation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 11,
+                            "line_start": null,
+                            "signal_id": "model_training",
+                            "signal_name": "Model training"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 8,
+                            "line_start": null,
+                            "signal_id": "model_training",
+                            "signal_name": "Model training"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 11,
+                            "line_start": null,
+                            "signal_id": "prediction",
+                            "signal_name": "Model prediction"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 8,
+                            "line_start": null,
+                            "signal_id": "prediction",
+                            "signal_name": "Model prediction"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 7,
+                            "line_start": null,
+                            "signal_id": "ml_imports",
+                            "signal_name": "Machine learning library usage"
+                        }
+                    ],
+                    "message": "All identified claim concepts have matching repository evidence."
+                },
+                {
+                    "claim": "Splitting data using train_test_split and evaluating performance with accuracy_score",
+                    "grounding_status": "supported",
+                    "concept_count": 2,
+                    "matched_concept_count": 2,
+                    "concept_coverage": 1.0,
+                    "concept_results": [
+                        {
+                            "concept": "train_test_split",
+                            "supported": true,
+                            "evidence_count": 2
+                        },
+                        {
+                            "concept": "accuracy_evaluation",
+                            "supported": true,
+                            "evidence_count": 3
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 6,
+                            "line_start": null,
+                            "signal_id": "ml_imports",
+                            "signal_name": "Machine learning library usage"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 6,
+                            "line_start": null,
+                            "signal_id": "train_test_split",
+                            "signal_name": "Training and testing data separation"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 9,
+                            "line_start": null,
+                            "signal_id": "ml_imports",
+                            "signal_name": "Machine learning library usage"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 9,
+                            "line_start": null,
+                            "signal_id": "evaluation",
+                            "signal_name": "Model evaluation metrics"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 12,
+                            "line_start": null,
+                            "signal_id": "evaluation",
+                            "signal_name": "Model evaluation metrics"
+                        }
+                    ],
+                    "message": "All identified claim concepts have matching repository evidence."
+                },
+                {
+                    "claim": "Applying StandardScaler for feature normalization",
+                    "grounding_status": "supported",
+                    "concept_count": 1,
+                    "matched_concept_count": 1,
+                    "concept_coverage": 1.0,
+                    "concept_results": [
+                        {
+                            "concept": "standard_scaler",
+                            "supported": true,
+                            "evidence_count": 2
+                        }
+                    ],
+                    "supporting_sources": [
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 10,
+                            "line_start": null,
+                            "signal_id": "ml_imports",
+                            "signal_name": "Machine learning library usage"
+                        },
+                        {
+                            "source_file": "KNN_Demo.ipynb",
+                            "source_url": "https://raw.githubusercontent.com/arnabtewaryself24/KNN-Demo/main/KNN_Demo.ipynb",
+                            "cell_index": 10,
+                            "line_start": null,
+                            "signal_id": "scaling",
+                            "signal_name": "Feature scaling"
+                        }
+                    ],
+                    "message": "All identified claim concepts have matching repository evidence."
+                }
+            ]
+        },
+        {
+            "capability": "Software Engineering",
+            "deterministic_status": "Insufficient evidence",
+            "evidence_item_count": 0,
+            "claim_count": 1,
+            "claims": [
+                {
+                    "claim": "No evidence found in the repository",
+                    "grounding_status": "manual_review_required",
+                    "concept_count": 0,
+                    "matched_concept_count": 0,
+                    "concept_coverage": 0.0,
+                    "concept_results": [],
+                    "supporting_sources": [],
+                    "message": "No configured technical concepts were identified. Manual review is required."
+                }
+            ]
+        },
+        {
+            "capability": "AI Development",
+            "deterministic_status": "Insufficient evidence",
+            "evidence_item_count": 0,
+            "claim_count": 1,
+            "claims": [
+                {
+                    "claim": "No evidence found in the repository",
+                    "grounding_status": "manual_review_required",
+                    "concept_count": 0,
+                    "matched_concept_count": 0,
+                    "concept_coverage": 0.0,
+                    "concept_results": [],
+                    "supporting_sources": [],
+                    "message": "No configured technical concepts were identified. Manual review is required."
+                }
+            ]
+        }
+    ],
+    "limitations": [
+        "Concept matching does not establish complete semantic correctness.",
+        "A matched source may support only part of a compound claim.",
+        "Configured patterns may miss valid implementations.",
+        "The validator does not execute repository code.",
+        "Claims about professional competence require broader evaluation.",
+        "Human review is recommended for important conclusions."
+    ]
+}
