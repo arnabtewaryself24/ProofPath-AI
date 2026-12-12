@@ -1,5 +1,20 @@
 
+import sys
 from pathlib import Path
+
+# =========================================================
+# 1. ADD PROJECT ROOT TO PYTHON PATH
+# =========================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+
+# =========================================================
+# 2. IMPORT DEPENDENCIES
+# =========================================================
 
 import streamlit as st
 
@@ -8,7 +23,9 @@ from app.ui.repository_intelligence import (
 )
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+# =========================================================
+# 3. APPLICATION CONFIGURATION
+# =========================================================
 
 CSS_PATH = (
     PROJECT_ROOT
@@ -18,7 +35,6 @@ CSS_PATH = (
     / "main.css"
 )
 
-
 st.set_page_config(
     page_title="Repository Intelligence | ProofPath AI",
     page_icon="🔎",
@@ -26,7 +42,10 @@ st.set_page_config(
 )
 
 
-# Load Repository Intelligence styling
+# =========================================================
+# 4. LOAD APPLICATION STYLING
+# =========================================================
+
 if CSS_PATH.exists():
 
     with open(
@@ -47,5 +66,8 @@ else:
     )
 
 
-# Render the existing working application
+# =========================================================
+# 5. RENDER APPLICATION
+# =========================================================
+
 render_repository_intelligence()
