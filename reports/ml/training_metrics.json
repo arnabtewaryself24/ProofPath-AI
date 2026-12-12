@@ -1,0 +1,111 @@
+{
+    "model_name": "TF-IDF + Logistic Regression",
+    "task": "Technical domain classification",
+    "input_feature": "Commit message",
+    "target": "Heuristic technical-domain label",
+    "label_type": "WEAK_HEURISTIC_LABEL",
+    "total_records": 258,
+    "unique_commits": 25,
+    "training_records": 176,
+    "testing_records": 82,
+    "training_commits": 18,
+    "testing_commits": 7,
+    "commit_group_overlap": 0,
+    "accuracy": 0.4024390243902439,
+    "macro_f1": 0.18832148243912952,
+    "weighted_f1": 0.23437442519221577,
+    "classes": [
+        "Build Systems",
+        "C",
+        "Configuration",
+        "Device Drivers",
+        "Documentation",
+        "Kernel Development",
+        "Other",
+        "Python",
+        "Rust",
+        "Systems Programming"
+    ],
+    "classification_report": {
+        "Build Systems": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "C": {
+            "precision": 0.3783783783783784,
+            "recall": 1.0,
+            "f1-score": 0.5490196078431373,
+            "support": 28.0
+        },
+        "Configuration": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "Device Drivers": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 24.0
+        },
+        "Documentation": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3.0
+        },
+        "Kernel Development": {
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1-score": 0.7692307692307693,
+            "support": 5.0
+        },
+        "Other": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "Python": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "Rust": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "Systems Programming": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 20.0
+        },
+        "accuracy": 0.4024390243902439,
+        "macro avg": {
+            "precision": 0.10033783783783785,
+            "recall": 0.2,
+            "f1-score": 0.13182503770739068,
+            "support": 82.0
+        },
+        "weighted avg": {
+            "precision": 0.1673121292023731,
+            "recall": 0.4024390243902439,
+            "f1-score": 0.23437442519221577,
+            "support": 82.0
+        }
+    },
+    "limitations": [
+        "Training labels are heuristic and not human-verified.",
+        "Commit messages may not accurately describe every changed file.",
+        "The dataset is small and class-imbalanced.",
+        "Evaluation does not establish developer proficiency.",
+        "The model does not establish individual authorship."
+    ]
+}

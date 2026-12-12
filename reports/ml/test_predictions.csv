@@ -1,0 +1,2435 @@
+commit_sha,repository,commit_date,commit_message,filename,extension,attribution_status,is_merge_commit,additions,deletions,changes,technical_domain,model_text,eligible_for_developer_analysis,label_type,predicted_domain,prediction_correct,prediction_confidence,prediction_status
+343b4b44a10f6e383bd829ba130024cfde2a08d4,eseiker/kernel-asahi,2025-10-19T14:54:08Z,"Merge tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull perf fixes from Borislav Petkov:
+
+ - Make sure perf reporting works correctly in setups using
+   overlayfs or FUSE
+
+ - Move the uprobe optimization to a better location logically
+
+* tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip:
+  perf/core: Fix MMAP2 event device with backing files
+  perf/core: Fix MMAP event path names with backing files
+  perf/core: F",kernel/events/core.c,.c,MERGE_REQUIRES_REVIEW,True,4,4,8,Kernel Development,"Merge tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull perf fixes from Borislav Petkov:
+
+ - Make sure perf reporting works correctly in setups using
+   overlayfs or FUSE
+
+ - Move the uprobe optimization to a better location logically
+
+* tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip:
+  perf/core: Fix MMAP2 event device with backing files
+  perf/core: Fix MMAP event path names with backing files
+  perf/core: F kernel/events/core.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,True,0.35339221841536717,REVIEW_REQUIRED
+343b4b44a10f6e383bd829ba130024cfde2a08d4,eseiker/kernel-asahi,2025-10-19T14:54:08Z,"Merge tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull perf fixes from Borislav Petkov:
+
+ - Make sure perf reporting works correctly in setups using
+   overlayfs or FUSE
+
+ - Move the uprobe optimization to a better location logically
+
+* tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip:
+  perf/core: Fix MMAP2 event device with backing files
+  perf/core: Fix MMAP event path names with backing files
+  perf/core: F",kernel/events/uprobes.c,.c,MERGE_REQUIRES_REVIEW,True,3,3,6,Kernel Development,"Merge tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull perf fixes from Borislav Petkov:
+
+ - Make sure perf reporting works correctly in setups using
+   overlayfs or FUSE
+
+ - Move the uprobe optimization to a better location logically
+
+* tag 'perf_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip:
+  perf/core: Fix MMAP2 event device with backing files
+  perf/core: Fix MMAP event path names with backing files
+  perf/core: F kernel/events/uprobes.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,True,0.35339221841536717,REVIEW_REQUIRED
+c7864eeaa4b743bffe4abb396a03b9d4730195fe,eseiker/kernel-asahi,2025-10-19T14:41:27Z,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the",arch/x86/kernel/cpu/amd.c,.c,MERGE_REQUIRES_REVIEW,True,14,2,16,Kernel Development,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the  arch/x86/kernel/cpu/amd.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,True,0.35115834724363165,REVIEW_REQUIRED
+c7864eeaa4b743bffe4abb396a03b9d4730195fe,eseiker/kernel-asahi,2025-10-19T14:41:27Z,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the",arch/x86/kernel/cpu/resctrl/monitor.c,.c,MERGE_REQUIRES_REVIEW,True,10,4,14,Kernel Development,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the  arch/x86/kernel/cpu/resctrl/monitor.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,True,0.35115834724363165,REVIEW_REQUIRED
+c7864eeaa4b743bffe4abb396a03b9d4730195fe,eseiker/kernel-asahi,2025-10-19T14:41:27Z,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the",arch/x86/mm/pat/set_memory.c,.c,MERGE_REQUIRES_REVIEW,True,1,1,2,Systems Programming,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the  arch/x86/mm/pat/set_memory.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,False,0.35115834724363165,REVIEW_REQUIRED
+c7864eeaa4b743bffe4abb396a03b9d4730195fe,eseiker/kernel-asahi,2025-10-19T14:41:27Z,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the",arch/x86/mm/tlb.c,.c,MERGE_REQUIRES_REVIEW,True,22,2,24,Systems Programming,"Merge tag 'x86_urgent_for_v6.18_rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip
+
+Pull x86 fixes from Borislav Petkov:
+
+ - Reset the why-the-system-rebooted register on AMD to avoid stale bits
+   remaining from previous boots
+
+ - Add a missing barrier in the TLB flushing code to prevent erroneously
+   not flushing a TLB generation
+
+ - Make sure cpa_flush() does not overshoot when computing the end range
+   of a flush region
+
+ - Fix resctrl bandwidth counting on AMD systems when the  arch/x86/mm/tlb.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,False,0.35115834724363165,REVIEW_REQUIRED
+648937f64a09ae4a938a6793f95207d955098038,eseiker/kernel-asahi,2025-10-18T18:38:28Z,"Merge tag 'tpmdd-next-v6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+
+Pull tpm fix from Jarkko Sakkinen:
+ ""Correct the state transitions for ARM FF-A to match the spec and how
+  tpm_crb behaves on other platforms""
+
+* tag 'tpmdd-next-v6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/jarkko/linux-tpmdd:
+  tpm_crb: Add idle support for the Arm FF-A start method",drivers/char/tpm/tpm_crb.c,.c,MERGE_REQUIRES_REVIEW,True,20,9,29,Device Drivers,"Merge tag 'tpmdd-next-v6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+
+Pull tpm fix from Jarkko Sakkinen:
+ ""Correct the state transitions for ARM FF-A to match the spec and how
+  tpm_crb behaves on other platforms""
+
+* tag 'tpmdd-next-v6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/jarkko/linux-tpmdd:
+  tpm_crb: Add idle support for the Arm FF-A start method drivers/char/tpm/tpm_crb.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19890567028210213,REVIEW_REQUIRED
+847f242f7a44fba5aab474534fc498033e48fd72,eseiker/kernel-asahi,2025-10-18T17:23:59Z,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size",fs/exfat/exfat_fs.h,.h,MERGE_REQUIRES_REVIEW,True,0,1,1,C,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size fs/exfat/exfat_fs.h",False,WEAK_HEURISTIC_LABEL,C,True,0.19930258641539061,REVIEW_REQUIRED
+847f242f7a44fba5aab474534fc498033e48fd72,eseiker/kernel-asahi,2025-10-18T17:23:59Z,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size",fs/exfat/file.c,.c,MERGE_REQUIRES_REVIEW,True,4,3,7,C,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size fs/exfat/file.c",False,WEAK_HEURISTIC_LABEL,C,True,0.19930258641539061,REVIEW_REQUIRED
+847f242f7a44fba5aab474534fc498033e48fd72,eseiker/kernel-asahi,2025-10-18T17:23:59Z,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size",fs/exfat/namei.c,.c,MERGE_REQUIRES_REVIEW,True,6,2,8,C,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size fs/exfat/namei.c",False,WEAK_HEURISTIC_LABEL,C,True,0.19930258641539061,REVIEW_REQUIRED
+847f242f7a44fba5aab474534fc498033e48fd72,eseiker/kernel-asahi,2025-10-18T17:23:59Z,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size",fs/exfat/nls.c,.c,MERGE_REQUIRES_REVIEW,True,0,3,3,C,"Merge tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat
+
+Pull exfat fixes from Namjae Jeon:
+
+ - Fix out-of-bounds in FS_IOC_SETFSLABEL
+
+ - Add validation for stream entry size to prevent infinite loop
+
+* tag 'exfat-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/linkinjeon/exfat:
+  exfat: fix out-of-bounds in exfat_nls_to_ucs2()
+  exfat: fix improper check of dentry.stream.valid_size fs/exfat/nls.c",False,WEAK_HEURISTIC_LABEL,C,True,0.19930258641539061,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",Documentation/virt/kvm/api.rst,.rst,MERGE_REQUIRES_REVIEW,True,17,3,20,Documentation,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o Documentation/virt/kvm/api.rst",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",Documentation/virt/kvm/devices/arm-vgic-v3.rst,.rst,MERGE_REQUIRES_REVIEW,True,2,1,3,Documentation,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o Documentation/virt/kvm/devices/arm-vgic-v3.rst",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/include/asm/el2_setup.h,.h,MERGE_REQUIRES_REVIEW,True,32,6,38,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/include/asm/el2_setup.h",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/include/asm/kvm_host.h,.h,MERGE_REQUIRES_REVIEW,True,50,0,50,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/include/asm/kvm_host.h",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/arch_timer.c,.c,MERGE_REQUIRES_REVIEW,True,14,91,105,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/arch_timer.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/arm.c,.c,MERGE_REQUIRES_REVIEW,True,7,0,7,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/arm.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/at.c,.c,MERGE_REQUIRES_REVIEW,True,5,2,7,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/at.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/config.c,.c,MERGE_REQUIRES_REVIEW,True,90,0,90,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/config.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/debug.c,.c,MERGE_REQUIRES_REVIEW,True,10,5,15,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/debug.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/guest.c,.c,MERGE_REQUIRES_REVIEW,True,0,70,70,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/guest.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/handle_exit.c,.c,MERGE_REQUIRES_REVIEW,True,6,1,7,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/handle_exit.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/hyp/include/hyp/switch.h,.h,MERGE_REQUIRES_REVIEW,True,17,131,148,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/hyp/include/hyp/switch.h",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/hyp/nvhe/pkvm.c,.c,MERGE_REQUIRES_REVIEW,True,1,0,1,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/hyp/nvhe/pkvm.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/nested.c,.c,MERGE_REQUIRES_REVIEW,True,6,3,9,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/nested.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/sys_regs.c,.c,MERGE_REQUIRES_REVIEW,True,105,26,131,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/sys_regs.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/sys_regs.h,.h,MERGE_REQUIRES_REVIEW,True,6,0,6,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/sys_regs.h",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/arm64/kvm/vgic/vgic-v3.c,.c,MERGE_REQUIRES_REVIEW,True,4,1,5,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/arm64/kvm/vgic/vgic-v3.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/x86/kvm/pmu.c,.c,MERGE_REQUIRES_REVIEW,True,5,3,8,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/x86/kvm/pmu.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",arch/x86/kvm/x86.c,.c,MERGE_REQUIRES_REVIEW,True,4,3,7,Systems Programming,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o arch/x86/kvm/x86.c",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",include/kvm/arm_arch_timer.h,.h,MERGE_REQUIRES_REVIEW,True,16,8,24,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o include/kvm/arm_arch_timer.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",include/linux/kvm_host.h,.h,MERGE_REQUIRES_REVIEW,True,11,1,12,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o include/linux/kvm_host.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",include/uapi/linux/kvm.h,.h,MERGE_REQUIRES_REVIEW,True,3,2,5,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o include/uapi/linux/kvm.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/arm64/arch_timer_edge_cases.c,.c,MERGE_REQUIRES_REVIEW,True,1,1,2,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/arm64/arch_timer_edge_cases.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/arm64/external_aborts.c,.c,MERGE_REQUIRES_REVIEW,True,43,0,43,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/arm64/external_aborts.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/arm64/get-reg-list.c,.c,MERGE_REQUIRES_REVIEW,True,96,3,99,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/arm64/get-reg-list.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/arm64/set_id_regs.c,.c,MERGE_REQUIRES_REVIEW,True,3,0,3,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/arm64/set_id_regs.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/arm64/vgic_lpi_stress.c,.c,MERGE_REQUIRES_REVIEW,True,2,1,3,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/arm64/vgic_lpi_stress.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/guest_memfd_test.c,.c,MERGE_REQUIRES_REVIEW,True,91,78,169,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/guest_memfd_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/include/arm64/processor.h,.h,MERGE_REQUIRES_REVIEW,True,11,1,12,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/include/arm64/processor.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/include/kvm_util.h,.h,MERGE_REQUIRES_REVIEW,True,27,0,27,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/include/kvm_util.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/include/test_util.h,.h,MERGE_REQUIRES_REVIEW,True,19,0,19,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/include/test_util.h",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/irqfd_test.c,.c,MERGE_REQUIRES_REVIEW,True,11,3,14,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/irqfd_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/lib/arm64/processor.c,.c,MERGE_REQUIRES_REVIEW,True,5,0,5,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/lib/arm64/processor.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/lib/kvm_util.c,.c,MERGE_REQUIRES_REVIEW,True,20,29,49,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/lib/kvm_util.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/lib/s390/processor.c,.c,MERGE_REQUIRES_REVIEW,True,5,0,5,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/lib/s390/processor.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/lib/test_util.c,.c,MERGE_REQUIRES_REVIEW,True,7,0,7,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/lib/test_util.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/lib/x86/processor.c,.c,MERGE_REQUIRES_REVIEW,True,5,0,5,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/lib/x86/processor.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/mmu_stress_test.c,.c,MERGE_REQUIRES_REVIEW,True,2,3,5,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/mmu_stress_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/pre_fault_memory_test.c,.c,MERGE_REQUIRES_REVIEW,True,114,17,131,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/pre_fault_memory_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/s390/ucontrol_test.c,.c,MERGE_REQUIRES_REVIEW,True,7,9,16,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/s390/ucontrol_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",tools/testing/selftests/kvm/set_memory_region_test.c,.c,MERGE_REQUIRES_REVIEW,True,8,9,17,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o tools/testing/selftests/kvm/set_memory_region_test.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",virt/kvm/Kconfig,,MERGE_REQUIRES_REVIEW,True,1,0,1,Other,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o virt/kvm/Kconfig",False,WEAK_HEURISTIC_LABEL,C,False,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",virt/kvm/guest_memfd.c,.c,MERGE_REQUIRES_REVIEW,True,49,26,75,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o virt/kvm/guest_memfd.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+02e5f74ef08d3e6afec438d571487d0d0cec3c48,eseiker/kernel-asahi,2025-10-18T17:07:14Z,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o",virt/kvm/kvm_main.c,.c,MERGE_REQUIRES_REVIEW,True,2,2,4,C,"Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm
+
+Pull kvm fixes from Paolo Bonzini:
+ ""ARM:
+
+   - Fix the handling of ZCR_EL2 in NV VMs
+
+   - Pick the correct translation regime when doing a PTW on the back of
+     a SEA
+
+   - Prevent userspace from injecting an event into a vcpu that isn't
+     initialised yet
+
+   - Move timer save/restore to the sysreg handling code, fixing EL2
+     timer access in the process
+
+   - Add FGT-based trapping of MDSCR_EL1 to reduce the overhead o virt/kvm/kvm_main.c",False,WEAK_HEURISTIC_LABEL,C,True,0.22318870230331098,REVIEW_REQUIRED
+f406055cb18c6e299c4a783fc1effeb16be41803,eseiker/kernel-asahi,2025-10-17T23:04:21Z,"Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux
+
+Pull arm64 fixes from Catalin Marinas:
+
+ - Explicitly encode the XZR register if the value passed to
+   write_sysreg_s() is 0.
+
+   The GIC CDEOI instruction is encoded as a system register write with
+   XZR as the source register. However, clang does not honour the ""Z""
+   register constraint, leading to incorrect code generation
+
+ - Ensure the interrupts (DAIF.IF) are unmasked when completing
+   single-step of",arch/arm64/include/asm/sysreg.h,.h,MERGE_REQUIRES_REVIEW,True,10,1,11,Systems Programming,"Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux
+
+Pull arm64 fixes from Catalin Marinas:
+
+ - Explicitly encode the XZR register if the value passed to
+   write_sysreg_s() is 0.
+
+   The GIC CDEOI instruction is encoded as a system register write with
+   XZR as the source register. However, clang does not honour the ""Z""
+   register constraint, leading to incorrect code generation
+
+ - Ensure the interrupts (DAIF.IF) are unmasked when completing
+   single-step of  arch/arm64/include/asm/sysreg.h",False,WEAK_HEURISTIC_LABEL,Kernel Development,False,0.22364076883217038,REVIEW_REQUIRED
+f406055cb18c6e299c4a783fc1effeb16be41803,eseiker/kernel-asahi,2025-10-17T23:04:21Z,"Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux
+
+Pull arm64 fixes from Catalin Marinas:
+
+ - Explicitly encode the XZR register if the value passed to
+   write_sysreg_s() is 0.
+
+   The GIC CDEOI instruction is encoded as a system register write with
+   XZR as the source register. However, clang does not honour the ""Z""
+   register constraint, leading to incorrect code generation
+
+ - Ensure the interrupts (DAIF.IF) are unmasked when completing
+   single-step of",arch/arm64/kernel/entry-common.c,.c,MERGE_REQUIRES_REVIEW,True,5,3,8,Kernel Development,"Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux
+
+Pull arm64 fixes from Catalin Marinas:
+
+ - Explicitly encode the XZR register if the value passed to
+   write_sysreg_s() is 0.
+
+   The GIC CDEOI instruction is encoded as a system register write with
+   XZR as the source register. However, clang does not honour the ""Z""
+   register constraint, leading to incorrect code generation
+
+ - Ensure the interrupts (DAIF.IF) are unmasked when completing
+   single-step of  arch/arm64/kernel/entry-common.c",False,WEAK_HEURISTIC_LABEL,Kernel Development,True,0.22364076883217038,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re","Documentation/devicetree/bindings/i2c/apm,xgene-slimpro-i2c.yaml",.yaml,MERGE_REQUIRES_REVIEW,True,36,0,36,Configuration,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re Documentation/devicetree/bindings/i2c/apm,xgene-slimpro-i2c.yaml",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",Documentation/devicetree/bindings/i2c/i2c-xgene-slimpro.txt,.txt,MERGE_REQUIRES_REVIEW,True,0,15,15,Documentation,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re Documentation/devicetree/bindings/i2c/i2c-xgene-slimpro.txt",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-amd-mp2.h,.h,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-amd-mp2.h",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-at91-core.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-at91-core.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-at91-master.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-at91-master.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-cadence.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-cadence.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-davinci.c,.c,MERGE_REQUIRES_REVIEW,True,0,2,2,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-davinci.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-designware-master.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-designware-master.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-hix5hd2.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-hix5hd2.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-i801.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-i801.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-img-scb.c,.c,MERGE_REQUIRES_REVIEW,True,0,3,3,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-img-scb.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-imx-lpi2c.c,.c,MERGE_REQUIRES_REVIEW,True,0,4,4,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-imx-lpi2c.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-imx.c,.c,MERGE_REQUIRES_REVIEW,True,0,3,3,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-imx.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-mv64xxx.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-mv64xxx.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-nvidia-gpu.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-nvidia-gpu.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-omap.c,.c,MERGE_REQUIRES_REVIEW,True,0,3,3,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-omap.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-qcom-cci.c,.c,MERGE_REQUIRES_REVIEW,True,0,2,2,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-qcom-cci.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-qcom-geni.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-qcom-geni.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-qup.c,.c,MERGE_REQUIRES_REVIEW,True,0,3,3,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-qup.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-riic.c,.c,MERGE_REQUIRES_REVIEW,True,0,2,2,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-riic.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-rzv2m.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-rzv2m.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-sprd.c,.c,MERGE_REQUIRES_REVIEW,True,0,2,2,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-sprd.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-stm32f7.c,.c,MERGE_REQUIRES_REVIEW,True,0,5,5,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-stm32f7.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-usbio.c,.c,MERGE_REQUIRES_REVIEW,True,1,0,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-usbio.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
+389dfd9db6384026fef50afdbf91bcc41446e032,eseiker/kernel-asahi,2025-10-17T15:12:19Z,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re",drivers/i2c/busses/i2c-xiic.c,.c,MERGE_REQUIRES_REVIEW,True,0,1,1,Device Drivers,"Merge tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux
+
+Pull i2c fixes from Wolfram Sang:
+
+ - PM cleanup after all prerequisites are merged with rc1
+
+ - usbio: missing addition after all dependencies are in
+
+ - slimpro: DT binding schema conversion
+
+* tag 'i2c-for-6.18-rc2' of git://git.kernel.org/pub/scm/linux/kernel/git/wsa/linux:
+  dt-bindings: i2c: Convert apm,xgene-slimpro-i2c to DT schema
+  i2c: usbio: Add ACPI device-id for MTL-CVF devices
+  i2c: Remove re drivers/i2c/busses/i2c-xiic.c",False,WEAK_HEURISTIC_LABEL,C,False,0.19730858034257742,REVIEW_REQUIRED
